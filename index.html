@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cartoon Friendship Video Generator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>🎬 1-Min Cartoon Friendship Video Maker</h1>
+        <p>Create Elaina & Eldho style videos instantly!</p>
+        
+        <form id="videoForm">
+            <div class="input-group">
+                <label>Girl Name:</label>
+                <input type="text" id="girlName" value="Elaina" required>
+            </div>
+            <div class="input-group">
+                <label>Boy Name:</label>
+                <input type="text" id="boyName" value="Eldho" required>
+            </div>
+            <div class="input-group">
+                <label>Bike Number:</label>
+                <input type="text" id="bikeNum" value="KL 38 J 1920" required>
+            </div>
+            <button type="submit">🎥 Generate 1-Min Video</button>
+        </form>
+        
+        <div id="loading" class="hidden">
+            <div class="spinner"></div>
+            <p>Creating your cartoon video...</p>
+        </div>
+        
+        <div id="result" class="hidden">
+            <video id="generatedVideo" controls></video>
+            <a id="downloadLink" download>💾 Download MP4</a>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
